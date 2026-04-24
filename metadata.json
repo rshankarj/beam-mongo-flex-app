@@ -1,0 +1,7 @@
+{
+  "name": "BigQuery to MongoDB with Voltage Encryption",
+  "parameters": [
+    {"name": "configPath", "label": "GCS Config Path"},
+    {"name": "serviceAccountPath", "label": "Service Account Path"}
+  ]
+}
